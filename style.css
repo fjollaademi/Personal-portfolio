@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #020617, #000);
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(2,6,23,0.95);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+.logo span {
+  color: #22d3ee;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar li a {
+  color: #e5e7eb;
+  text-decoration: none;
+  margin-left: 25px;
+  position: relative;
+}
+
+.navbar li a::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background: #268ab4;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+.navbar li a:hover::after {
+  width: 100%;
+}
+
+/* MOBILE MENU ICON */
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  padding: 6rem 2rem;
+  min-height: 90vh;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text span {
+  color: #38bdf8;
+  text-shadow: 0 0 15px #38bdf8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(56,189,248,0.4);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #38bdf8;
+  color: #020617;
+  box-shadow: 0 0 30px #38bdf8;
+}
+
+.hero-img img {
+  width: 260px;
+  border-radius: 50%;
+  border: 4px solid #184d64;
+  box-shadow: 0 0 30px #0f506c;
+  
+}
+
+/* SECTIONS */
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section h2 {
+  color: #38bdf8;
+  text-shadow: 0 0 10px #38bdf8;
+  margin-bottom: 2rem;
+}
+
+/* SKILLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.skill-card {
+  background: rgba(2,6,23,0.7);
+  padding: 1rem;
+  border-radius: 8px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.skill-card:hover {
+  box-shadow: 0 0 20px #22d3ee;
+  transform: scale(1.05);
+
+}
+
+/* PROJECTS */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: rgba(2,6,23,0.8);
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  box-shadow: 0 0 25px #38bdf8;
+  transform: translateY(-8px);
+}
+
+/* Experience */
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.experience-card {
+  background: rgba(2,6,23,0.8);
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.experience-card:hover {
+  box-shadow: 0 0 25px #38bdf8;
+  transform: translateY(-8px);
+}
+
+/* CONTACT */
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: white;
+}
+
+.contact button {
+  padding: 0.8rem;
+  background: transparent;
+  border: 2px solid #22d3ee;
+  color: #22d3ee;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #22d3ee;
+  color: #020617;
+  box-shadow: 0 0 20px #22d3ee;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #020617;
+  color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 2rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar ul {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #020617;
+    width: 100%;
+    flex-direction: column;
+    display: none;
+  }
+
+  .navbar ul.active {
+    display: flex;
+  }
+
+  .navbar ul li {
+    padding: 1rem;
+    text-align: center;
+  }
+}
